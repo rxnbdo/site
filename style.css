@@ -1,5 +1,6 @@
 * { box-sizing: border-box; }
 
+/*interface du jeu*/
 body {
   margin: 0;
   min-height: 100vh;
@@ -10,13 +11,14 @@ body {
   color: #e8e4dc;
   font-family: "Courier New", monospace;
 }
-
+/*largeur du cadre de jeu*/
 #cadre {
   width: 100%;
   max-width: 960px;
   padding: 0.75rem;
 }
 
+/*barre d'information*/
 #hud {
   display: flex;
   flex-wrap: wrap;
@@ -26,10 +28,13 @@ body {
   font-size: 0.95rem;
 }
 
+/*chiffres en orange*/
 #hud strong { color: #fca311; }
 
+/*nombre de points vitaux*/
 .pv { display: flex; align-items: center; gap: 0.5rem; }
 
+/*cadre vide des barres d'endurance et de pv*/
 .barre {
   width: 140px;
   height: 12px;
@@ -38,6 +43,7 @@ body {
 }
 .barre.petite { width: 70px; height: 8px; }
 
+/*remplissage des barres d'endurance et de PV*/
 #pvBarre { height: 100%; width: 10%; background: #c0392b; }
 #pvBarre.pret { background: #fca311; }
 #enduBarre { height: 100%; width: 100%; background: #3b82f6; }
@@ -46,6 +52,7 @@ body {
 
 .scene { position: relative; }
 
+/*taille du jeu*/
 canvas {
   display: block;
   width: 100%;
@@ -56,6 +63,7 @@ canvas {
   image-rendering: pixelated;
 }
 
+/*Message affiché dans le jeu*/
 #hint, #toast {
   position: absolute;
   left: 50%;
@@ -67,10 +75,13 @@ canvas {
   pointer-events: none;
   white-space: nowrap;
 }
+
+/*pas de message d'aide tant qu'on est pas devant le magasin*/
 #hint { bottom: 0.75rem; display: none; }
 #toast { top: 0.75rem; opacity: 0; transition: opacity 0.3s; }
 #toast.on { opacity: 1; }
 
+/*ecran de menu et de fin*/
 #ecran {
   position: absolute;
   inset: 3px;
@@ -83,8 +94,10 @@ canvas {
   background: rgba(5, 3, 10, 0.88);
   text-align: center;
 }
+/*cache l'écran de menu et de fin pendant la partie*/
 #ecran.cache { display: none; }
 
+/*Gros titre*/
 #titre {
   margin: 0;
   font-size: clamp(1.8rem, 6vw, 3.2rem);
@@ -92,6 +105,7 @@ canvas {
   color: #fca311;
 }
 
+/*Texte d'explication*/
 #texte {
   max-width: 34rem;
   margin: 0;
@@ -99,6 +113,7 @@ canvas {
   color: #cfcac0;
 }
 
+/*Bouton jouer ou rejouer*/
 #bouton {
   padding: 0.7rem 2rem;
   background: #c0392b;

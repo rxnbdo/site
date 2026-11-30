@@ -8,24 +8,36 @@
 </head>
 <body>
   <div id="cadre">
+    <!--l'interface du jeu prend tout le cadre de l'écran-->
+
+    <!--barre d'informations-->
     <div id="hud">
       <div class="pv">
         <span>PV <strong id="pvTxt">10</strong>/<span id="pvMax">100</span></span>
         <div class="barre"><div id="pvBarre"></div></div>
+        <!--permet de savoir à combien de point de vie nous sommes-->
       </div>
       <div>Butin <strong id="butin">0</strong></div>
+      <!--permet de savoir combien d'objets nous avons voler-->
       <div>Magasins <strong id="magasins">0</strong>/24</div>
+      <!--permet savoir combien de magasin il y a en tout et combien nous en avons piller-->
       <div>Policiers <strong id="flics">0</strong></div>
+      <!--permet de savoir combien de policiers sont présents dans le jeu, on peut y voir l'évolution au fil du jeu-->
       <div class="endu">
         <span>Course</span>
+        <!--barre d'endurance qui se vide lorsqu'on court-->
         <div class="barre petite"><div id="enduBarre"></div></div>
       </div>
     </div>
 
+   <!--scénographie du jeu-->
     <div class="scene">
       <canvas id="jeu" width="320" height="192"></canvas>
+      <!--message qui s'affiche pour nous expliquer comment piller le magasin -->
       <div id="hint"></div>
+      <!-- message qui nous indique quand le magasin est pillé et combien de PV il nous rapporte-->
       <div id="toast"></div>
+      <!-- écran de menu, de victoire ou de défaite-->
       <div id="ecran">
         <h1 id="titre">ÉMEUTES</h1>
         <p id="texte"></p>
